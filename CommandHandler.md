@@ -1,4 +1,4 @@
-[quartz](Home) › ["handlers/CommandHandler"](handlers/CommandHandler)
+[quartz](Home) › ["handlers/CommandHandler"](CommandHandler)
 
 # External module: "handlers/CommandHandler"
 
