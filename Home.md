@@ -1,7 +1,3 @@
-[quartz](Home) › [Globals](globals.md)
-
-# quartz
-
 ![](https://file.coffee/g5x8wAFT4.png)
 
 <h1 align="center"><strong>Quartz</strong></h1>
